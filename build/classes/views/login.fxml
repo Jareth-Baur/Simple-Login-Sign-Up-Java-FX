@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- views/login.fxml -->
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.LoginController"
+            prefWidth="400" prefHeight="500"
+            style="-fx-background-color: linear-gradient(to bottom right, #4facfe, #00f2fe);">
+
+    <VBox alignment="CENTER" spacing="15" layoutX="50" layoutY="80" prefWidth="300">
+        <Label text="Welcome Back 👋" style="-fx-font-size: 24px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+        <TextField fx:id="usernameField" promptText="Username"
+                   style="-fx-background-radius: 10; -fx-padding: 10;"/>
+        <PasswordField fx:id="passwordField" promptText="Password"
+                       style="-fx-background-radius: 10; -fx-padding: 10;"/>
+
+        <Button text="Login" onAction="#handleLogin"
+                style="-fx-background-color: white; -fx-text-fill: #4facfe; -fx-font-weight: bold; -fx-background-radius: 10;"/>
+
+        <Label fx:id="messageLabel" style="-fx-text-fill: white;"/>
+
+        <Hyperlink text="Create an account" onAction="#goToSignUp"
+                   style="-fx-text-fill: white;"/>
+    </VBox>
+</AnchorPane>
+
